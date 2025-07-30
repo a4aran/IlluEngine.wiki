@@ -10,7 +10,5 @@ Next you'll need to install **pygame** (pygame-ce should work), to install it cl
 
 Next you'll need to download **Illu** itself, click [here](https://github.com/a4aran/IlluEngine/wiki/Download-and-Installation) and follow the download guide on the site
 
-After downloading **Illu** you'll need to extract it into your game's folder
-
 ## How to use it?
 If it is your first time with **Illu** click [here](nuhuh)

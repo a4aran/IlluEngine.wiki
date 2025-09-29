@@ -25,3 +25,5 @@ self.get_ui("default").get_text_display(
     "text_display_name"
 )
 ```
+
+*There's a method to get UI

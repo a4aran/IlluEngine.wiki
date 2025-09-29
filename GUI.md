@@ -14,4 +14,4 @@ It also has a dict `data` that by deafult stores:
 Which is used for changing scenes
 
 GUI Elements:
-- [Button]()
+- [Button](https://github.com/a4aran/IlluEngine/wiki/Button)

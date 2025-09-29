@@ -1,3 +1,5 @@
+Sub-class of [UI](https://github.com/a4aran/IlluEngine/wiki/UI)
+
 Graphical User Interface (**GUI**)
 
 In **Illu** GUI elements/objects are those that user can intereact with, like a button.

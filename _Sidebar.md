@@ -1,5 +1,0 @@
-User Interface (**UI**)
-- [GUI](/gui)
-    - [Buttons](#buttons)
-- [UI](/ui)
-    - [Text Display](#text-display)

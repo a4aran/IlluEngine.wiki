@@ -1,3 +1,2 @@
 User Interface (**UI**)
-
-[GUI](#gui)
+- [GUI](#gui)

@@ -10,8 +10,9 @@ No matter which method you select the result will be a **zip** file.
 
 After downloading the **zip** file create a folder where you want to make your game. Next extract/unpack the file and put the content inside your game's folder.
 
-After adding the engine into your project folder you can run `python -m Illusion.run` in the terminal from the root directory.
+After adding the engine into your project folder you can run `python -m run.py` in the terminal from the root directory.
 
 # Updating
 
 Updating the `su` versions of the engine works by pasting the newer version into the project folder.
+Adviced to only update the **Illusion package**. Other files can be safely updated after your revision.

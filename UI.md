@@ -26,4 +26,4 @@ self.get_ui("default").get_text_display(
 )
 ```
 
-*There's a method to get UI
+*There's a method to get GUI
